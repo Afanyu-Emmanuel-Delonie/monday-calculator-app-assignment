@@ -90,7 +90,7 @@ function Calculator() {
   return (
     <div className="relative bg-white rounded-xl md:rounded-2xl shadow-xl overflow-hidden w-full max-w-[95vw] sm:max-w-sm md:max-w-md">
 
-      {/* Display */}
+  
       <div className="bg-brand px-3 sm:px-5 pt-3 sm:pt-4 pb-2 sm:pb-3">
         <div className="flex justify-between items-center mb-1">
           <span className="text-white/50 text-[10px] sm:text-xs">MEM: {memory}</span>
@@ -105,7 +105,7 @@ function Calculator() {
         <p className="text-white text-2xl sm:text-4xl font-light text-right truncate mt-1">{display}</p>
       </div>
 
-      {/* History panel */}
+     
       {showHistory && (
         <div className="absolute inset-0 z-10 bg-white flex flex-col">
           <div className="bg-brand px-5 py-3 flex justify-between items-center">

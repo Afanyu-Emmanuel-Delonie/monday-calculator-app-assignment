@@ -61,7 +61,6 @@ function Keys({ onKeyPress }) {
 
   return (
     <div onClick={handleClick}>
-      {/* 4-col on mobile */}
       <div className="sm:hidden flex flex-col gap-px bg-gray-200">
         {rows4.map((row, i) => (
           <div key={i} className="flex gap-px">
@@ -79,7 +78,7 @@ function Keys({ onKeyPress }) {
         ))}
       </div>
 
-      {/* 6-col on sm+ */}
+   
       <div className="hidden sm:flex flex-col gap-px bg-gray-200">
         {rows6.map((row, i) => (
           <div key={i} className="flex gap-px">
